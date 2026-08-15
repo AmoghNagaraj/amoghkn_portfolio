@@ -166,6 +166,35 @@
     text-shadow: 0 0 8px var(--green-glow);
   }
 
+  .nav-social {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .nav-social a {
+    width: 30px; height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--green-mid);
+    border-radius: 4px;
+    color: var(--green-dim);
+    text-decoration: none;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.2s;
+  }
+  .nav-social a:hover {
+    color: var(--black);
+    background: var(--green);
+    border-color: var(--green);
+    box-shadow: 0 0 12px var(--green-glow);
+  }
+  @media (max-width: 780px) {
+    .nav-social { display: none; }
+  }
+
   /* ===== HERO ===== */
   #hero {
     min-height: 100vh;
@@ -982,6 +1011,11 @@
       <li><a href="#education">education</a></li>
       <li><a href="#contact">contact</a></li>
     </ul>
+    <div class="nav-social">
+      <a href="https://www.linkedin.com/in/amogh-kotha-a5617823b" target="_blank" rel="noopener" title="LinkedIn">in</a>
+      <a href="https://github.com/AmoghNagaraj" target="_blank" rel="noopener" title="GitHub">gh</a>
+      <a href="https://amoghnagaraj.github.io/amoghkn_portfolio/" target="_blank" rel="noopener" title="Portfolio">pf</a>
+    </div>
   </div>
 </nav>
 
@@ -992,7 +1026,7 @@
     <div class="hero-content">
       <div class="hero-prompt">// Welcome to my terminal portfolio</div>
       <div class="hero-name glitch">Amogh Kotha Nagaraj</div>
-      <div class="hero-title">Engineering Apprentice @ <span>Bosch Global Software Technologies Pvt. Ltd.</span></div>
+      <div class="hero-title">Engineer | AI &amp; Quantum Engineer @ <span>Bosch Global Software Technologies Pvt. Ltd.</span></div>
 
       <div class="typing-block">
         <div class="prompt-line">
@@ -1041,7 +1075,7 @@
           <div class="t-line"><span class="t-comment">// Amogh Kotha Nagaraj</span></div>
           <div class="t-line">{</div>
           <div class="t-line">&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Amogh Kotha Nagaraj"</span>,</div>
-          <div class="t-line">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"Eng. Apprentice"</span>,</div>
+          <div class="t-line">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"Engineer | AI &amp; Quantum Engineer"</span>,</div>
           <div class="t-line">&nbsp;&nbsp;<span class="t-key">"company"</span>: <span class="t-val">"Bosch Global Software Technologies Pvt. Ltd."</span>,</div>
           <div class="t-line">&nbsp;&nbsp;<span class="t-key">"location"</span>: <span class="t-val">"Bangalore, India"</span>,</div>
           <div class="t-line">&nbsp;&nbsp;<span class="t-key">"education"</span>: <span class="t-val">"B.E. AI&ML (Honors)"</span>,</div>
@@ -1098,7 +1132,18 @@
     <div class="exp-list">
       <div class="exp-item reveal">
         <div class="exp-time">
-          <div class="exp-date">Aug 2025<br>↕ Present</div>
+          <div class="exp-date">Aug 2026<br>↕ Present</div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-role">Engineer | AI &amp; Quantum Engineer</div>
+          <div class="exp-company">Bosch Global Software Technologies Pvt. Ltd.</div>
+          <div class="exp-desc">Continuing development of Quantum AI solutions for AI/ML workloads and edge devices in an expanded engineering capacity, building on 5+ patents applied for during the apprenticeship.</div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-time">
+          <div class="exp-date">Aug 2025<br>↕ Jul 2026</div>
         </div>
         <div class="exp-content">
           <div class="exp-role">Engineering Apprentice</div>
